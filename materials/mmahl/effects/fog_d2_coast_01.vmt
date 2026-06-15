@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/fog_d2_coast_01"
+	"$additive" "1"
+}

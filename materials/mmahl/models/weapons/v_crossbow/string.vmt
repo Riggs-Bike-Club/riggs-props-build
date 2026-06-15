@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_crossbow/string"
+	"$model" "1"
+	"$bumpmap" "models/weapons/v_crossbow/string_normal"
+}

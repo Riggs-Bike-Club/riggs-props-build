@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/fog_d1_trainstation_02"
+	"$additive" "1"
+}

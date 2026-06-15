@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/shadertest/envball_3"
+	"$model" "1"
+}

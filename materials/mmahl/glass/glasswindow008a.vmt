@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "glass/glasswindow008a"
+	"$model" "1"
+	"$translucent" "1"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[.5 .5 .5]"
+	"$bumpmap" "glass/glasswindow008a_normal"
+}

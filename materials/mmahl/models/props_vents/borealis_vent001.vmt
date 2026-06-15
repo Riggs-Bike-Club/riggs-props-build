@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_vents/borealis_vent001"
+	"$model" "1"
+	"$bumpmap" "models/props_vents/borealis_vent001_normal"
+}

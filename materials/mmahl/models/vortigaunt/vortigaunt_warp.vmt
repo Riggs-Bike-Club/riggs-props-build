@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/vortigaunt/vortigaunt_warp"
+	"$model" "1"
+}

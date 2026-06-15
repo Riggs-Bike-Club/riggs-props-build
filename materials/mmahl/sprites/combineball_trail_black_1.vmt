@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "sprites/combineball_trail_black_1"
+	"$additive" "1"
+}

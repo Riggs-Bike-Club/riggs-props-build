@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_slam/retexture trigger"
+	"$model" "1"
+}

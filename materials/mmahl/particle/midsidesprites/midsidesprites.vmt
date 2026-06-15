@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/midsidesprites/midsidesprites"
+	"$additive" "1"
+}

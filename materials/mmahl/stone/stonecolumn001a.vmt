@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "stone/stonecolumn001a"
+	"$model" "1"
+	"$bumpmap" "stone/stonecolumn001a_normal"
+}

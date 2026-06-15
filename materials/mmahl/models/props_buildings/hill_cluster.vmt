@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_buildings/hill_cluster"
+	"$model" "1"
+}

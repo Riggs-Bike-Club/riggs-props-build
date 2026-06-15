@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/tp_eyefx/tp3eyefx"
+	"$additive" "1"
+}

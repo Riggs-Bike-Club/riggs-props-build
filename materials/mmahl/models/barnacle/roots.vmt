@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/barnacle/roots"
+	"$model" "1"
+	"$bumpmap" "models/barnacle/roots_normal"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Riggs' Bike Club - Props & Build Pack",
+  "type": "model",
+  "tags": [
+    "build",
+    "scenic"
+  ],
+  "ignore": [
+    "*.qc",
+    "*.smd",
+    "*.vta",
+    "*.vrd",
+    "*.qci",
+    "*.dmx",
+    "*.tga",
+    "*.psd",
+    "modelsrc/*",
+    "materialsrc/*",
+    "*.bak"
+  ]
+}

@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/particle_square_gradient"
+	"$additive" "1"
+}

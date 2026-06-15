@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_skybox/coast01_sheet_darker"
+	"$model" "1"
+}

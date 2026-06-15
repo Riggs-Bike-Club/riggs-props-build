@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/player/player_chrome1"
+	"$model" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/brokenglass/glassbroken_piece2"
+	"$model" "1"
+	"$envmapmask" "models/brokenglass/glassbroken_piece2_mask"
+}

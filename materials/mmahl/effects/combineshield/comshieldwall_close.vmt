@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/combineshield/comshieldwall_close"
+	"$additive" "1"
+}

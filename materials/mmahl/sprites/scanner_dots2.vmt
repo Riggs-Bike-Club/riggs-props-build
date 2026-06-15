@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "sprites/scanner_dots2"
+	"$additive" "1"
+}

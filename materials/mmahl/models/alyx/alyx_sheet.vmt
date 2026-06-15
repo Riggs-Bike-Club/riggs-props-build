@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/alyx/alyx_sheet"
+	"$model" "1"
+	"$bumpmap" "models/alyx/alyx_sheet_normal"
+}

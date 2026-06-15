@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/kleiner/walter_face"
+	"$model" "1"
+	"$bumpmap" "models/kleiner/walter_face_normal"
+}

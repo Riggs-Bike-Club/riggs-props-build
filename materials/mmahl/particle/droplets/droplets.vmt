@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/droplets/droplets"
+	"$additive" "1"
+}

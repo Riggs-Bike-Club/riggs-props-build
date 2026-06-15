@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/effects/portal_camera_tint"
+	"$model" "1"
+}

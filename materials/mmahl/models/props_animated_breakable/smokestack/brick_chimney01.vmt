@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_animated_breakable/smokestack/brick_chimney01"
+	"$model" "1"
+}

@@ -1,0 +1,11 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "nature/cliffface002a"
+	"$surfaceprop" "dirt"
+	"$bumpmap" "nature/cliffface002a_normal"
+
+	"$detail" "detail\rock_detail_01"
+	"$detailscale" "11"
+	"$detailblendfactor" 1
+	"$detailblendmode" 0
+}

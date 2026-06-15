@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "decals/leaves_ground01"
+	"$model" "1"
+	"$decal" "1"
+	"$translucent" "1"
+	"$nocull" "1"
+}

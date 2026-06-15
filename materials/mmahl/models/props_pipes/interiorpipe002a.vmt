@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_pipes/interiorpipe002a"
+	"$model" "1"
+	"$bumpmap" "models/props_pipes/interiorpipe002a_normal"
+}

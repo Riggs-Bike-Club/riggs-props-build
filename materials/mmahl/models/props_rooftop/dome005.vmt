@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_rooftop/dome005"
+	"$model" "1"
+	"$bumpmap" "models/props_rooftop/dome005_normal"
+}

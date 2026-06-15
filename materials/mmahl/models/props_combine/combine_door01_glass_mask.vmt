@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_combine/combine_door01_glass_mask"
+	"$model" "1"
+}

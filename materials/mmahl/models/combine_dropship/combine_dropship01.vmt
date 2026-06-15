@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_dropship/combine_dropship01"
+	"$model" "1"
+	"$bumpmap" "models/combine_dropship/combine_dropship01_normal"
+}

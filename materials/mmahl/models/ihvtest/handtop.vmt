@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/ihvtest/handtop"
+	"$model" "1"
+	"$envmapmask" "models/ihvtest/handtop_mask"
+}

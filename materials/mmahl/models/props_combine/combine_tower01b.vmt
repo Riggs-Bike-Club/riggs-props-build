@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_combine/combine_tower01b"
+	"$model" "1"
+	"$envmapmask" "models/props_combine/combine_tower01b_mask"
+}

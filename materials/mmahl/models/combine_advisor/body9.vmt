@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_advisor/body9"
+	"$model" "1"
+	"$envmapmask" "models/combine_advisor/body9_mask"
+}

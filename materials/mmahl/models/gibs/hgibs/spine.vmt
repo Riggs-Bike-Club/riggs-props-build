@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gibs/hgibs/spine"
+	"$model" "1"
+	"$bumpmap" "models/gibs/hgibs/spine_normal"
+}

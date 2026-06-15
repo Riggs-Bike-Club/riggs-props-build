@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "metal/metalwall015b"
+	"$model" "1"
+	"$bumpmap" "metal/metalwall015b_normal"
+}

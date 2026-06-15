@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/old/sphere_dx7"
+	"$additive" "1"
+}

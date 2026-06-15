@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_crossbow/rebar_glow"
+	"$model" "1"
+}

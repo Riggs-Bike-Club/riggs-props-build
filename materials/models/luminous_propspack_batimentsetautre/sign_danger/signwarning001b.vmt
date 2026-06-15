@@ -1,0 +1,6 @@
+"vertexlitgeneric"
+{
+	// original shader: basetimeslightmap
+	"$basetexture" "props/signwarning001b"
+	"$surfaceprop" "metalpanel"
+}

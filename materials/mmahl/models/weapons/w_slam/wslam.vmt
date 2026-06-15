@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/w_slam/wslam"
+	"$model" "1"
+}

@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/tesla_glow"
+	"$additive" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "concrete/concretefloor010b"
+	"$model" "1"
+	"$bumpmap" "concrete/concretefloor010b_normal"
+}

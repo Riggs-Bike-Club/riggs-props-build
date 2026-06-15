@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/perftest/high_poly_test"
+	"$model" "1"
+}

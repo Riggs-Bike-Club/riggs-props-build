@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_trainstation/trainstation_bench001"
+	"$model" "1"
+}

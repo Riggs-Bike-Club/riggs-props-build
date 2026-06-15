@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_helicopter/combine_helicopter_phong"
+	"$model" "1"
+}

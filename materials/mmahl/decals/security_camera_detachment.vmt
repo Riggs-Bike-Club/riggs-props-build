@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "decals/security_camera_detachment"
+	"$model" "1"
+	"$decal" "1"
+	"$translucent" "1"
+	"$nocull" "1"
+}

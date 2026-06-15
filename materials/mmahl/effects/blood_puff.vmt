@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/blood_puff"
+	"$additive" "1"
+}

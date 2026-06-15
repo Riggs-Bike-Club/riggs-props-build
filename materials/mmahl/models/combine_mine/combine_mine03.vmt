@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_mine/combine_mine03"
+	"$model" "1"
+	"$bumpmap" "models/combine_mine/combine_mine03_normal"
+}

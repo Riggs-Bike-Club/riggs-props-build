@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_canal/generator01"
+	"$model" "1"
+	"$bumpmap" "models/props_canal/generator01_normal"
+}

@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/particle_glow_05"
+	"$additive" "1"
+}

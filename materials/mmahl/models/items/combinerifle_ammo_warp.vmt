@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/items/combinerifle_ammo_warp"
+	"$model" "1"
+}

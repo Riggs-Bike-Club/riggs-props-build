@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "props/plasticceiling001a"
+	"$model" "1"
+	"$bumpmap" "props/plasticceiling001a_normal"
+}

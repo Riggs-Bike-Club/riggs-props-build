@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "sprites/tp_beam001"
+	"$additive" "1"
+}

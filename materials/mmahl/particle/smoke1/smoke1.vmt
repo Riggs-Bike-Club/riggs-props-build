@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/smoke1/smoke1"
+	"$additive" "1"
+}

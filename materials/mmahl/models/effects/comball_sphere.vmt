@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/effects/comball_sphere"
+	"$model" "1"
+}

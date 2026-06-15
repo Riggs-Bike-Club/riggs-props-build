@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/effects/portalrift"
+	"$model" "1"
+	"$bumpmap" "models/effects/portalrift_normal"
+}

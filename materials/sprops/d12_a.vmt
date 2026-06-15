@@ -1,0 +1,6 @@
+VertexLitGeneric
+{
+	$basetexture		sprops/d12
+	$halflambert		1
+	$model				1
+}

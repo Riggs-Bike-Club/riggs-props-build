@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gunship/gunshipsheet"
+	"$model" "1"
+	"$bumpmap" "models/gunship/gunshipsheet_normal"
+}

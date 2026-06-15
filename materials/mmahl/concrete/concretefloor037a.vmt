@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "concrete/concretefloor037a"
+	"$model" "1"
+	"$envmapmask" "concrete/concretefloor037a_mask"
+}

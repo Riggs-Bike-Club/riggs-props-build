@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/dog/dog_sheet"
+	"$model" "1"
+}

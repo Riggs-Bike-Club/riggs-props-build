@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_combine/dispenser_sheet"
+	"$model" "1"
+	"$envmapmask" "models/props_combine/dispenser_sheet_mask"
+}

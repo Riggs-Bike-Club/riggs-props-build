@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_crossbow/rebar"
+	"$model" "1"
+	"$bumpmap" "models/weapons/v_crossbow/rebar_normal"
+}

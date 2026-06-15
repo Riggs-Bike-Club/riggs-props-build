@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/rifle_shell/black"
+	"$model" "1"
+}

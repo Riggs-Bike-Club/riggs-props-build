@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/tools/camera/lightning"
+	"$model" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "storefront_template/storefront_template001d"
+	"$model" "1"
+	"$envmapmask" "storefront_template/storefront_template001d_mask"
+}

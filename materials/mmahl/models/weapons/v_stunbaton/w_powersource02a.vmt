@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_stunbaton/w_powersource02a"
+	"$model" "1"
+}

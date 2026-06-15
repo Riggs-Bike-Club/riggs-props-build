@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_foliage/driftwood_01a"
+	"$model" "1"
+	"$bumpmap" "models/props_foliage/driftwood_01a_normal"
+}

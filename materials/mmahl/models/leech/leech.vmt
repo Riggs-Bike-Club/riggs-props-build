@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/leech/leech"
+	"$model" "1"
+	"$bumpmap" "models/leech/leech_normal"
+}

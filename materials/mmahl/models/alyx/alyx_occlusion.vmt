@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/alyx/alyx_occlusion"
+	"$model" "1"
+}

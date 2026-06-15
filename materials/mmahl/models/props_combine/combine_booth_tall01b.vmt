@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_combine/combine_booth_tall01b"
+	"$model" "1"
+	"$bumpmap" "models/props_combine/combine_booth_tall01b_normal"
+}

@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/fogcards/fogcard_mask_01"
+	"$additive" "1"
+}

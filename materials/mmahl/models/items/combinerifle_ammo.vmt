@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/items/combinerifle_ammo"
+	"$model" "1"
+	"$bumpmap" "models/items/combinerifle_ammo_normal"
+}

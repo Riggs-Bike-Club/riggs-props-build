@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_soldier/combine_elite_phong"
+	"$model" "1"
+}

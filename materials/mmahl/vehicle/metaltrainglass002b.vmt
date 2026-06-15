@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "vehicle/metaltrainglass002b"
+	"$model" "1"
+	"$envmapmask" "vehicle/metaltrainglass002b_mask"
+}

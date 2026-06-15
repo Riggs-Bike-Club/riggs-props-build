@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_irifle/v_irifle_core"
+	"$model" "1"
+}

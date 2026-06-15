@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/zombie_classic/zombie_classic_sheet"
+	"$model" "1"
+	"$bumpmap" "models/zombie_classic/zombie_classic_sheet_normal"
+}

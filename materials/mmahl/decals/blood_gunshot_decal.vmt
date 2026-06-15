@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "decals/blood_gunshot_decal"
+	"$model" "1"
+	"$decal" "1"
+	"$translucent" "1"
+	"$nocull" "1"
+}

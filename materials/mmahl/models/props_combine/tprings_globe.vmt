@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_combine/tprings_globe"
+	"$model" "1"
+}

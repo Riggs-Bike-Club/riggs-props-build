@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/brokenglass/glassbroken_piece1_mask"
+	"$model" "1"
+}

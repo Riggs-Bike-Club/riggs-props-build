@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/prisonmap_disp"
+	"$additive" "1"
+}

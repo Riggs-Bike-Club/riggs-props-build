@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/tracer_middle"
+	"$additive" "1"
+}

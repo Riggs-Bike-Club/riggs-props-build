@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/crane_docks/crane_base"
+	"$model" "1"
+}

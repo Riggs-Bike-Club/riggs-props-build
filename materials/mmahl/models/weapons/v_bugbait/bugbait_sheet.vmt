@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_bugbait/bugbait_sheet"
+	"$model" "1"
+	"$bumpmap" "models/weapons/v_bugbait/bugbait_sheet_normal"
+}

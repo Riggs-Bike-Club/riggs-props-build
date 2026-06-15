@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/effects/com_shield001a"
+	"$model" "1"
+	"$bumpmap" "models/effects/com_shield001a_normal"
+}

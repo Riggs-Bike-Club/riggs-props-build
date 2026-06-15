@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_trainstation/trainstation_clock_glass001"
+	"$model" "1"
+	"$envmapmask" "models/props_trainstation/trainstation_clock_glass001_mask"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/items/healthkit01"
+	"$model" "1"
+	"$envmapmask" "models/items/healthkit01_mask"
+}

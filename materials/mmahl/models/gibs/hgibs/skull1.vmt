@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gibs/hgibs/skull1"
+	"$model" "1"
+	"$bumpmap" "models/gibs/hgibs/skull1_normal"
+}

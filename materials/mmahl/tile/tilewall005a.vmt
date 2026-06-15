@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "tile/tilewall005a"
+	"$model" "1"
+	"$bumpmap" "tile/tilewall005a_normal"
+}

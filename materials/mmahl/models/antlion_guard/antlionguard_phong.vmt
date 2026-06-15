@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/antlion_guard/antlionguard_phong"
+	"$model" "1"
+}

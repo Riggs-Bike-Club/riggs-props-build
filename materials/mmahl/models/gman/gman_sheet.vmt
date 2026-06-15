@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gman/gman_sheet"
+	"$model" "1"
+	"$bumpmap" "models/gman/gman_sheet_normal"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/items/combine_rifle_cartridge01"
+	"$model" "1"
+	"$envmapmask" "models/items/combine_rifle_cartridge01_mask"
+}

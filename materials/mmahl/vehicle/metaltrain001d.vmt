@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "vehicle/metaltrain001d"
+	"$model" "1"
+	"$bumpmap" "vehicle/metaltrain001d_normal"
+}

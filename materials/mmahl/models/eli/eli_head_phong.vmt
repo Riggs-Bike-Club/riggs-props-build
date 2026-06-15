@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/eli/eli_head_phong"
+	"$model" "1"
+}

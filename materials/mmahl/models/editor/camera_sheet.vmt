@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/editor/camera_sheet"
+	"$model" "1"
+}

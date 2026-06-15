@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/laser1_smoke"
+	"$additive" "1"
+}

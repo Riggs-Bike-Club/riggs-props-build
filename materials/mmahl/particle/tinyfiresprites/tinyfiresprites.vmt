@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/tinyfiresprites/tinyfiresprites"
+	"$additive" "1"
+}

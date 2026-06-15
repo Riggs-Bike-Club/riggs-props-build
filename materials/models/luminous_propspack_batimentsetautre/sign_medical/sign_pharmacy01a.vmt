@@ -1,0 +1,5 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "props/sign_pharmacy01a"
+	"$surfaceprop" "metal"
+}

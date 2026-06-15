@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/kleiner/walter_face_phong"
+	"$model" "1"
+}

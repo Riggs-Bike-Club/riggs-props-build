@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/shadertest/shader3"
+	"$model" "1"
+	"$bumpmap" "models/shadertest/shader3_normal"
+}

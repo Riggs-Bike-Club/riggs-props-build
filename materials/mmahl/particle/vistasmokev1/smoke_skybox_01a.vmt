@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/vistasmokev1/smoke_skybox_01a"
+	"$additive" "1"
+}

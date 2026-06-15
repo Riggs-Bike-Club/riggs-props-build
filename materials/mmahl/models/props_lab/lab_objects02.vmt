@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_lab/lab_objects02"
+	"$model" "1"
+	"$envmapmask" "models/props_lab/lab_objects02_mask"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_grenade/rim"
+	"$model" "1"
+	"$bumpmap" "models/weapons/v_grenade/rim_normal"
+}

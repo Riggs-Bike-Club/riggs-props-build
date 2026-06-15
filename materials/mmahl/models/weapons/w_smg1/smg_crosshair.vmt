@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/w_smg1/smg_crosshair"
+	"$model" "1"
+}

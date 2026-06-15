@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gman/gmanface_phong"
+	"$model" "1"
+}

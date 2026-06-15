@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/w_rocket_launcher/w_rpg_sheet"
+	"$model" "1"
+}

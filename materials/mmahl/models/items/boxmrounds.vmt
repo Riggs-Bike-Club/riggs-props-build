@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/items/boxmrounds"
+	"$model" "1"
+	"$bumpmap" "models/items/boxmrounds_normal"
+}

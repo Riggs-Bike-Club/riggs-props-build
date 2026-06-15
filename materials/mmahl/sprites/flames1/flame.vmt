@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "sprites/flames1/flame"
+	"$additive" "1"
+}

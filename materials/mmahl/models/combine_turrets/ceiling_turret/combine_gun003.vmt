@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_turrets/ceiling_turret/combine_gun003"
+	"$model" "1"
+	"$envmapmask" "models/combine_turrets/ceiling_turret/combine_gun003_mask"
+}

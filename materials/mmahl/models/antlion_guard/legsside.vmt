@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/antlion_guard/legsside"
+	"$model" "1"
+	"$bumpmap" "models/antlion_guard/legsside_normal"
+}

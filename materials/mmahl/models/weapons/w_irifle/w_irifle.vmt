@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/w_irifle/w_irifle"
+	"$model" "1"
+	"$bumpmap" "models/weapons/w_irifle/w_irifle_normal"
+}

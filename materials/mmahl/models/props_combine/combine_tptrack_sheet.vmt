@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_combine/combine_tptrack_sheet"
+	"$model" "1"
+}

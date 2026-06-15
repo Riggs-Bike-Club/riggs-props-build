@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/smokestackfallback"
+	"$additive" "1"
+}

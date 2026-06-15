@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "building_template/building_template013c"
+	"$model" "1"
+	"$bumpmap" "building_template/building_template013c_normal"
+}

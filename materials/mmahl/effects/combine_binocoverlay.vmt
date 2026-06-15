@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/combine_binocoverlay"
+	"$additive" "1"
+}

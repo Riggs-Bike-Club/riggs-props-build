@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_wasteland/prison_objects004"
+	"$model" "1"
+	"$envmapmask" "models/props_wasteland/prison_objects004_mask"
+}

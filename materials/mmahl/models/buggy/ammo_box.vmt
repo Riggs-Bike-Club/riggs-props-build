@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/buggy/ammo_box"
+	"$model" "1"
+}

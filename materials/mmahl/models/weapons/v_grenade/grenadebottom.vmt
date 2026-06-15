@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_grenade/grenadebottom"
+	"$model" "1"
+}

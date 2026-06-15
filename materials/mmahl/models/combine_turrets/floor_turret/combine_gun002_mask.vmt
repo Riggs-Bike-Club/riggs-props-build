@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_turrets/floor_turret/combine_gun002_mask"
+	"$model" "1"
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_stunstick/v_stunstick_diffuse"
+	"$model" "1"
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/soldier_stripped/soldier_stripped_comp"
+	"$model" "1"
+}

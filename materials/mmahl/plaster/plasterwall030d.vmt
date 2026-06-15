@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "plaster/plasterwall030d"
+	"$model" "1"
+	"$bumpmap" "plaster/plasterwall030d_normal"
+}

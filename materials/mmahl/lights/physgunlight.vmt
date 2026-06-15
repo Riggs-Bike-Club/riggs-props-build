@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "lights/physgunlight"
+	"$model" "1"
+}

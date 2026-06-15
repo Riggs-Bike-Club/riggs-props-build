@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "sprites/crosshairs"
+	"$additive" "1"
+}

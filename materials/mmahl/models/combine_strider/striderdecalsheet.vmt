@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_strider/striderdecalsheet"
+	"$model" "1"
+	"$bumpmap" "models/combine_strider/striderdecalsheet_normal"
+}

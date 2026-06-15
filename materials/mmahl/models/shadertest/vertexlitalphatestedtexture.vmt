@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/shadertest/vertexlitalphatestedtexture"
+	"$model" "1"
+}

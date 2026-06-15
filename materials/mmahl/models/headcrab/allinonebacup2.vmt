@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/headcrab/allinonebacup2"
+	"$model" "1"
+	"$bumpmap" "models/headcrab/allinonebacup2_normal"
+}

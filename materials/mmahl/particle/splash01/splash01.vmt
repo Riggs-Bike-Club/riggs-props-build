@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/splash01/splash01"
+	"$additive" "1"
+}

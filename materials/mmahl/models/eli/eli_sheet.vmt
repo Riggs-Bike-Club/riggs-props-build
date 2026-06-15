@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/eli/eli_sheet"
+	"$model" "1"
+	"$bumpmap" "models/eli/eli_sheet_normal"
+}

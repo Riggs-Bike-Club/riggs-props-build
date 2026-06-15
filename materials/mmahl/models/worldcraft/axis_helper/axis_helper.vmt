@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/worldcraft/axis_helper/axis_helper"
+	"$model" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_c17/cashregister01a"
+	"$model" "1"
+	"$envmapmask" "models/props_c17/cashregister01a_mask"
+}

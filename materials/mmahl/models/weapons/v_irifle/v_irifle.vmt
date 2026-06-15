@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_irifle/v_irifle"
+	"$model" "1"
+	"$bumpmap" "models/weapons/v_irifle/v_irifle_normal"
+	"$envmapmask" "models/weapons/v_irifle/v_irifle_mask"
+}

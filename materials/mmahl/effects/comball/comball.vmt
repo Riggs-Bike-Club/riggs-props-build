@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/comball/comball"
+	"$additive" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_borealis/light_decklight"
+	"$model" "1"
+	"$envmapmask" "models/props_borealis/light_decklight_mask"
+}

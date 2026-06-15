@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_rooftop/rooftop_set01a"
+	"$model" "1"
+	"$envmapmask" "models/props_rooftop/rooftop_set01a_mask"
+}

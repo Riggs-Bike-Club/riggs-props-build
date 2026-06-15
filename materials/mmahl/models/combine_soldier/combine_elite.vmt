@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_soldier/combine_elite"
+	"$model" "1"
+	"$bumpmap" "models/combine_soldier/combine_elite_normal"
+}

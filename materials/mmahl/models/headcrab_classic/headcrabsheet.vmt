@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/headcrab_classic/headcrabsheet"
+	"$model" "1"
+	"$bumpmap" "models/headcrab_classic/headcrabsheet_normal"
+}

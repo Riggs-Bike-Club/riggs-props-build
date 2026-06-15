@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/weapons/v_slam/v_slam"
+	"$model" "1"
+	"$bumpmap" "models/weapons/v_slam/v_slam_normal"
+}

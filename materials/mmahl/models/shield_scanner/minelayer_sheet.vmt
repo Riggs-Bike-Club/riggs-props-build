@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/shield_scanner/minelayer_sheet"
+	"$model" "1"
+	"$bumpmap" "models/shield_scanner/minelayer_sheet_normal"
+}

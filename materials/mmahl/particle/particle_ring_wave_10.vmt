@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "particle/particle_ring_wave_10"
+	"$additive" "1"
+}

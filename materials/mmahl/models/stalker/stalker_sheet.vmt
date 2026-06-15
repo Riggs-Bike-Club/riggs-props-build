@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/stalker/stalker_sheet"
+	"$model" "1"
+	"$bumpmap" "models/stalker/stalker_sheet_normal"
+}

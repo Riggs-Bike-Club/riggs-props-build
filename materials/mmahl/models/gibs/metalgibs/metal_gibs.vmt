@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/gibs/metalgibs/metal_gibs"
+	"$model" "1"
+}

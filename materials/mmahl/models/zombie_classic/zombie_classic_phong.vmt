@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/zombie_classic/zombie_classic_phong"
+	"$model" "1"
+}

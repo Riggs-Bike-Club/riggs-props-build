@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_c17/door01a_skin14"
+	"$model" "1"
+	"$bumpmap" "models/props_c17/door01a_skin14_normal"
+}

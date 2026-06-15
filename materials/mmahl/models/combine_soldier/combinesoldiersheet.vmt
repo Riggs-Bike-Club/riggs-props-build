@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_soldier/combinesoldiersheet"
+	"$model" "1"
+	"$envmapmask" "models/combine_soldier/combinesoldiersheet_mask"
+}

@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/fog_gradient"
+	"$additive" "1"
+}

@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "effects/flicker_256"
+	"$additive" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "wood/wooddoor007b"
+	"$model" "1"
+	"$envmapmask" "wood/wooddoor007b_mask"
+}

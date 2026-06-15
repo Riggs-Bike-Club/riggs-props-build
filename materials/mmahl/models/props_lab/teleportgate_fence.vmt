@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_lab/teleportgate_fence"
+	"$model" "1"
+}

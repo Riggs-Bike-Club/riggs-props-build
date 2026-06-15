@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "sprites/strider_blackball"
+	"$additive" "1"
+}

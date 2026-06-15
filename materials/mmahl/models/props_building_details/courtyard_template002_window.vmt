@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_building_details/courtyard_template002_window"
+	"$model" "1"
+}

@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/breen/breen_sheet"
+	"$model" "1"
+	"$bumpmap" "models/breen/breen_sheet_normal"
+}

@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/combine_soldier/combinesoldier_shotgun_noalpha"
+	"$model" "1"
+}

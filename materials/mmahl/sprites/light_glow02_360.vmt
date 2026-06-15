@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture" "sprites/light_glow02_360"
+	"$additive" "1"
+}

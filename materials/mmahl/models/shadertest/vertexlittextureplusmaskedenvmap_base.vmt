@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/shadertest/vertexlittextureplusmaskedenvmap_base"
+	"$model" "1"
+}

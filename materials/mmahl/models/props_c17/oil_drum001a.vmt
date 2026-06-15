@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props_c17/oil_drum001a"
+	"$model" "1"
+	"$bumpmap" "models/props_c17/oil_drum001a_normal"
+}

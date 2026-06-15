@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/barnacle/tongue"
+	"$model" "1"
+	"$bumpmap" "models/barnacle/tongue_normal"
+}
