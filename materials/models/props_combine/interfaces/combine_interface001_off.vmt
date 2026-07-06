@@ -1,0 +1,9 @@
+VertexLitGeneric
+{
+	"$basetexture" "models/props_combine/interfaces/combine_interface001_off"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$envmaptint" "[ .1 .1 .1]"
+
+}
+
